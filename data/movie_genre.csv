@@ -1,0 +1,1755 @@
+movie_id,genre
+0111161,Epic
+0111161,Period Drama
+0111161,Prison Drama
+0111161,Drama
+0068646,Epic
+0068646,Gangster
+0068646,Tragedy
+0068646,Crime
+0068646,Drama
+0468569,Action Epic
+0468569,Epic
+0468569,Psychological Drama
+0468569,Psychological Thriller
+0468569,Superhero
+0468569,Tragedy
+0468569,Action
+0468569,Crime
+0468569,Drama
+0468569,Thriller
+0071562,Epic
+0071562,Gangster
+0071562,Tragedy
+0071562,Crime
+0071562,Drama
+0050083,Legal Drama
+0050083,Psychological Drama
+0050083,Crime
+0050083,Drama
+0167260,Action Epic
+0167260,Adventure Epic
+0167260,Epic
+0167260,Fantasy Epic
+0167260,Mountain Adventure
+0167260,Quest
+0167260,Sword & Sorcery
+0167260,Tragedy
+0167260,Adventure
+0167260,Drama
+0108052,Docudrama
+0108052,Epic
+0108052,Historical Epic
+0108052,Period Drama
+0108052,Prison Drama
+0108052,Psychological Drama
+0108052,Tragedy
+0108052,Biography
+0108052,Drama
+0108052,History
+0120737,Action Epic
+0120737,Adventure Epic
+0120737,Dark Fantasy
+0120737,Epic
+0120737,Fantasy Epic
+0120737,Quest
+0120737,Sword & Sorcery
+0120737,Adventure
+0120737,Drama
+0120737,Fantasy
+0110912,Dark Comedy
+0110912,Drug Crime
+0110912,Gangster
+0110912,Crime
+0110912,Drama
+0060196,Action Epic
+0060196,Adventure Epic
+0060196,Dark Comedy
+0060196,Desert Adventure
+0060196,Epic
+0060196,Period Drama
+0060196,Quest
+0060196,Spaghetti Western
+0060196,Western Epic
+0060196,Adventure
+0167261,Action Epic
+0167261,Adventure Epic
+0167261,Dark Fantasy
+0167261,Epic
+0167261,Fantasy Epic
+0167261,Quest
+0167261,Sword & Sorcery
+0167261,Adventure
+0167261,Drama
+0167261,Fantasy
+0109830,Epic
+0109830,Period Drama
+0109830,Romantic Epic
+0109830,Tragic Romance
+0109830,Drama
+0109830,Romance
+0137523,Dark Comedy
+0137523,Psychological Drama
+0137523,Psychological Thriller
+0137523,Workplace Drama
+0137523,Crime
+0137523,Drama
+0137523,Thriller
+1375666,Action Epic
+1375666,Adventure Epic
+1375666,Epic
+1375666,Psychological Thriller
+1375666,Sci-Fi Epic
+1375666,Action
+1375666,Adventure
+1375666,Sci-Fi
+1375666,Thriller
+0080684,Action Epic
+0080684,Adventure Epic
+0080684,Dark Fantasy
+0080684,Dystopian Sci-Fi
+0080684,Epic
+0080684,Fantasy Epic
+0080684,Quest
+0080684,Sci-Fi Epic
+0080684,Space Sci-Fi
+0080684,Sword & Sorcery
+0133093,Action Epic
+0133093,Artificial Intelligence
+0133093,Cyberpunk
+0133093,Dystopian Sci-Fi
+0133093,Gun Fu
+0133093,Martial Arts
+0133093,Sci-Fi Epic
+0133093,Action
+0133093,Sci-Fi
+0099685,Docudrama
+0099685,Gangster
+0099685,True Crime
+0099685,Biography
+0099685,Crime
+0099685,Drama
+0816692,Adventure Epic
+0816692,Epic
+0816692,Psychological Drama
+0816692,Quest
+0816692,Sci-Fi Epic
+0816692,Space Sci-Fi
+0816692,Time Travel
+0816692,Adventure
+0816692,Drama
+0816692,Sci-Fi
+0073486,Dark Comedy
+0073486,Medical Drama
+0073486,Psychological Drama
+0073486,Drama
+0114369,Cop Drama
+0114369,Hard-boiled Detective
+0114369,Police Procedural
+0114369,Psychological Drama
+0114369,Psychological Thriller
+0114369,Serial Killer
+0114369,Tragedy
+0114369,Crime
+0114369,Drama
+0114369,Mystery
+0038650,Feel-Good Romance
+0038650,Holiday Family
+0038650,Holiday Romance
+0038650,Psychological Drama
+0038650,Supernatural Fantasy
+0038650,Drama
+0038650,Family
+0038650,Fantasy
+0038650,Holiday
+0038650,Romance
+0102926,Police Procedural
+0102926,Psychological Drama
+0102926,Psychological Horror
+0102926,Psychological Thriller
+0102926,Serial Killer
+0102926,Crime
+0102926,Drama
+0102926,Horror
+0102926,Thriller
+0047478,Japanese
+0047478,Action Epic
+0047478,Epic
+0047478,Period Drama
+0047478,Samurai
+0047478,Action
+0047478,Drama
+0120815,Epic
+0120815,Period Drama
+0120815,Psychological Drama
+0120815,Tragedy
+0120815,War Epic
+0120815,Drama
+0120815,War
+0120689,Period Drama
+0120689,Prison Drama
+0120689,Supernatural Fantasy
+0120689,Tragedy
+0120689,Crime
+0120689,Drama
+0120689,Fantasy
+0120689,Mystery
+0317248,Portuguese
+0317248,Caper
+0317248,Coming-of-Age
+0317248,Gangster
+0317248,Crime
+0317248,Drama
+0118799,Italian
+0118799,Period Drama
+0118799,Psychological Drama
+0118799,Romantic Comedy
+0118799,Tragedy
+0118799,Tragic Romance
+0118799,Comedy
+0118799,Drama
+0118799,Romance
+0118799,War
+0103064,Action Epic
+0103064,Artificial Intelligence
+0103064,Dark Comedy
+0103064,Dystopian Sci-Fi
+0103064,Sci-Fi Epic
+0103064,Time Travel
+0103064,Action
+0103064,Adventure
+0103064,Sci-Fi
+0076759,Action Epic
+0076759,Adventure Epic
+0076759,Dystopian Sci-Fi
+0076759,Epic
+0076759,Fantasy Epic
+0076759,Quest
+0076759,Sci-Fi Epic
+0076759,Space Sci-Fi
+0076759,Sword & Sorcery
+0076759,Action
+0088763,High-Concept Comedy
+0088763,Teen Adventure
+0088763,Teen Comedy
+0088763,Time Travel
+0088763,Urban Adventure
+0088763,Adventure
+0088763,Comedy
+0088763,Sci-Fi
+0245429,Japanese
+0245429,Anime
+0245429,Coming-of-Age
+0245429,Fairy Tale
+0245429,Hand-Drawn Animation
+0245429,Quest
+0245429,Supernatural Fantasy
+0245429,Adventure
+0245429,Animation
+0245429,Family
+0253474,Docudrama
+0253474,Epic
+0253474,Period Drama
+0253474,Tragedy
+0253474,War Epic
+0253474,Biography
+0253474,Drama
+0253474,Music
+0253474,War
+0172495,Action Epic
+0172495,Adventure Epic
+0172495,Epic
+0172495,Period Drama
+0172495,Sword & Sandal
+0172495,Action
+0172495,Adventure
+0172495,Drama
+6751668,Korean
+6751668,Dark Comedy
+6751668,Psychological Drama
+6751668,Psychological Thriller
+6751668,Tragedy
+6751668,Drama
+6751668,Thriller
+0054215,Dark Comedy
+0054215,Psychological Horror
+0054215,Psychological Thriller
+0054215,Slasher Horror
+0054215,Suspense Mystery
+0054215,Drama
+0054215,Horror
+0054215,Mystery
+0054215,Thriller
+0095327,Japanese
+0095327,Adult Animation
+0095327,Anime
+0095327,Hand-Drawn Animation
+0095327,Period Drama
+0095327,Tragedy
+0095327,Animation
+0095327,Drama
+0095327,War
+0110357,Adventure Epic
+0110357,Animal Adventure
+0110357,Coming-of-Age
+0110357,Epic
+0110357,Hand-Drawn Animation
+0110357,Jungle Adventure
+0110357,Adventure
+0110357,Animation
+0110357,Drama
+0110357,Family
+0056058,Japanese
+0056058,Epic
+0056058,Period Drama
+0056058,Drama
+0056058,Mystery
+0407887,Cop Drama
+0407887,Epic
+0407887,Gangster
+0407887,Crime
+0407887,Drama
+0407887,Thriller
+2582802,Psychological Drama
+2582802,Drama
+2582802,Music
+0482571,Period Drama
+0482571,Steampunk
+0482571,Tragedy
+0482571,Drama
+0482571,Mystery
+0482571,Sci-Fi
+0482571,Thriller
+0120586,Political Drama
+0120586,Prison Drama
+0120586,Psychological Drama
+0120586,Tragedy
+0120586,Crime
+0120586,Drama
+0110413,Gangster
+0110413,One-Person Army Action
+0110413,Tragedy
+0110413,Action
+0110413,Crime
+0110413,Drama
+0110413,Thriller
+9362722,Action Epic
+9362722,Adventure Epic
+9362722,Computer Animation
+9362722,Dark Comedy
+9362722,Epic
+9362722,Fantasy Epic
+9362722,Sci-Fi Epic
+9362722,Superhero
+9362722,Supernatural Fantasy
+9362722,Teen Adventure
+0095765,Italian
+0095765,Coming-of-Age
+0095765,Drama
+0095765,Romance
+0034583,Psychological Drama
+0034583,Drama
+0034583,Romance
+0034583,War
+1675434,French
+1675434,Buddy Comedy
+1675434,Docudrama
+1675434,Comedy
+1675434,Drama
+0114814,Caper
+0114814,Gangster
+0114814,Heist
+0114814,Psychological Drama
+0114814,Psychological Thriller
+0114814,Suspense Mystery
+0114814,Whodunnit
+0114814,Crime
+0114814,Drama
+0114814,Mystery
+0078748,Alien Invasion
+0078748,Cyberpunk
+0078748,Monster Horror
+0078748,Space Sci-Fi
+0078748,Tragedy
+0078748,Horror
+0078748,Sci-Fi
+0027977,Romantic Comedy
+0027977,Satire
+0027977,Slapstick
+0027977,Comedy
+0027977,Drama
+0027977,Romance
+0047396,Dark Comedy
+0047396,Psychological Thriller
+0047396,Suspense Mystery
+0047396,Drama
+0047396,Mystery
+0047396,Thriller
+1853728,Dark Comedy
+1853728,Epic
+1853728,One-Person Army Action
+1853728,Period Drama
+1853728,Western Epic
+1853728,Drama
+1853728,Western
+0064116,Adventure Epic
+0064116,Desert Adventure
+0064116,Epic
+0064116,Period Drama
+0064116,Quest
+0064116,Spaghetti Western
+0064116,Western Epic
+0064116,Drama
+0064116,Western
+0021749,Feel-Good Romance
+0021749,Romantic Comedy
+0021749,Satire
+0021749,Slapstick
+0021749,Comedy
+0021749,Drama
+0021749,Romance
+0078788,Adventure Epic
+0078788,Epic
+0078788,Hard-boiled Detective
+0078788,Psychological Drama
+0078788,Quest
+0078788,Suspense Mystery
+0078788,War Epic
+0078788,Drama
+0078788,Mystery
+0078788,War
+0910970,Adventure Epic
+0910970,Artificial Intelligence
+0910970,Computer Animation
+0910970,Dystopian Sci-Fi
+0910970,Epic
+0910970,Psychological Drama
+0910970,Sci-Fi Epic
+0910970,Space Sci-Fi
+0910970,Adventure
+0910970,Animation
+0209144,Psychological Thriller
+0209144,Suspense Mystery
+0209144,Drama
+0209144,Mystery
+0209144,Thriller
+15239678,Action Epic
+15239678,Adventure Epic
+15239678,Desert Adventure
+15239678,Epic
+15239678,Sci-Fi Epic
+15239678,Space Sci-Fi
+15239678,Action
+15239678,Adventure
+15239678,Drama
+15239678,Sci-Fi
+0082971,Action Epic
+0082971,Adventure Epic
+0082971,Desert Adventure
+0082971,Globetrotting Adventure
+0082971,Quest
+0082971,Action
+0082971,Adventure
+4154756,Action Epic
+4154756,Adventure Epic
+4154756,Dark Comedy
+4154756,Epic
+4154756,Sci-Fi Epic
+4154756,Space Sci-Fi
+4154756,Superhero
+4154756,Action
+4154756,Adventure
+4154756,Sci-Fi
+0405094,German
+0405094,Political Thriller
+0405094,Psychological Drama
+0405094,Spy
+0405094,Drama
+0405094,Mystery
+0405094,Thriller
+4633694,Coming-of-Age
+4633694,Computer Animation
+4633694,Dark Comedy
+4633694,Superhero
+4633694,Supernatural Fantasy
+4633694,Teen Adventure
+4633694,Teen Drama
+4633694,Urban Adventure
+4633694,Action
+4633694,Adventure
+0043014,Dark Comedy
+0043014,Film Noir
+0043014,Psychological Drama
+0043014,Showbiz Drama
+0043014,Tragedy
+0043014,Drama
+0051201,Legal Drama
+0051201,Legal Thriller
+0051201,Whodunnit
+0051201,Crime
+0051201,Drama
+0051201,Mystery
+0051201,Thriller
+0050825,Epic
+0050825,Legal Drama
+0050825,Period Drama
+0050825,Political Drama
+0050825,Psychological Drama
+0050825,Tragedy
+0050825,War Epic
+0050825,Drama
+0050825,War
+0081505,Psychological Drama
+0081505,Psychological Horror
+0081505,Supernatural Horror
+0081505,Drama
+0081505,Horror
+0032553,Dark Comedy
+0032553,Parody
+0032553,Political Drama
+0032553,Satire
+0032553,Slapstick
+0032553,Comedy
+0032553,Drama
+0032553,War
+0361748,Dark Comedy
+0361748,Period Drama
+0361748,Adventure
+0361748,Drama
+0361748,War
+23849204,Hindi
+23849204,Docudrama
+23849204,Biography
+23849204,Drama
+0090605,Alien Invasion
+0090605,Cyberpunk
+0090605,Monster Horror
+0090605,Space Sci-Fi
+0090605,Survival
+0090605,Tragedy
+0090605,Action
+0090605,Adventure
+0090605,Horror
+0090605,Sci-Fi
+0057565,Japanese
+0057565,Police Procedural
+0057565,Crime
+0057565,Drama
+0057565,Mystery
+0057565,Thriller
+1345836,Action Epic
+1345836,Epic
+1345836,Superhero
+1345836,Tragedy
+1345836,Action
+1345836,Crime
+1345836,Drama
+1345836,Thriller
+2380307,Computer Animation
+2380307,Dark Comedy
+2380307,Supernatural Fantasy
+2380307,Adventure
+2380307,Animation
+2380307,Drama
+2380307,Family
+2380307,Fantasy
+2380307,Music
+2380307,Mystery
+4154796,Action Epic
+4154796,Adventure Epic
+4154796,Dark Comedy
+4154796,Epic
+4154796,Sci-Fi Epic
+4154796,Space Sci-Fi
+4154796,Superhero
+4154796,Time Travel
+4154796,Tragedy
+4154796,Action
+0119217,Coming-of-Age
+0119217,Psychological Drama
+0119217,Drama
+0119217,Romance
+0086879,Costume Drama
+0086879,Epic
+0086879,Period Drama
+0086879,Tragedy
+0086879,Biography
+0086879,Drama
+0086879,Music
+0114709,Buddy Comedy
+0114709,Computer Animation
+0114709,Supernatural Fantasy
+0114709,Urban Adventure
+0114709,Adventure
+0114709,Animation
+0114709,Comedy
+0114709,Family
+0114709,Fantasy
+5311514,Japanese
+5311514,Anime
+5311514,Hand-Drawn Animation
+5311514,Psychological Drama
+5311514,Shōjo
+5311514,Animation
+5311514,Drama
+5311514,Fantasy
+5311514,Romance
+0082096,German
+0082096,Epic
+0082096,Period Drama
+0082096,Psychological Drama
+0082096,War Epic
+0082096,Drama
+0082096,War
+0364569,Korean
+0364569,Dark Comedy
+0364569,One-Person Army Action
+0364569,Psychological Drama
+0364569,Psychological Thriller
+0364569,Suspense Mystery
+0364569,Action
+0364569,Drama
+0364569,Mystery
+0364569,Thriller
+0057012,Dark Comedy
+0057012,Farce
+0057012,Political Drama
+0057012,Quirky Comedy
+0057012,Satire
+0057012,Tragedy
+0057012,Comedy
+0057012,War
+0112573,Action Epic
+0112573,Costume Drama
+0112573,Epic
+0112573,Period Drama
+0112573,War Epic
+0112573,Biography
+0112573,Drama
+0112573,War
+0119698,Japanese
+0119698,Action Epic
+0119698,Adult Animation
+0119698,Adventure Epic
+0119698,Anime
+0119698,Dark Fantasy
+0119698,Epic
+0119698,Fantasy Epic
+0119698,Hand-Drawn Animation
+0119698,Quest
+0169547,Dark Comedy
+0169547,Psychological Drama
+0169547,Tragedy
+0169547,Drama
+1187043,Hindi
+1187043,Buddy Comedy
+1187043,Coming-of-Age
+1187043,Quirky Comedy
+1187043,Satire
+1187043,Comedy
+1187043,Drama
+8267604,Arabic
+8267604,Coming-of-Age
+8267604,Legal Drama
+8267604,Psychological Drama
+8267604,Drama
+7286456,Psychological Drama
+7286456,Psychological Thriller
+7286456,Tragedy
+7286456,Crime
+7286456,Drama
+7286456,Thriller
+0045152,Classic Musical
+0045152,Feel-Good Romance
+0045152,Jukebox Musical
+0045152,Romantic Comedy
+0045152,Satire
+0045152,Slapstick
+0045152,Comedy
+0045152,Musical
+0045152,Romance
+0087843,Dark Comedy
+0087843,Epic
+0087843,Gangster
+0087843,Period Drama
+0087843,Crime
+0087843,Drama
+0091251,Russian
+0091251,Epic
+0091251,Period Drama
+0091251,Psychological Drama
+0091251,Tragedy
+0091251,War Epic
+0091251,Drama
+0091251,Thriller
+0091251,War
+0180093,Psychological Drama
+0180093,Tragedy
+0180093,Drama
+0086190,Action Epic
+0086190,Adventure Epic
+0086190,Dark Fantasy
+0086190,Dystopian Sci-Fi
+0086190,Epic
+0086190,Fantasy Epic
+0086190,Globetrotting Adventure
+0086190,Quest
+0086190,Sci-Fi Epic
+0086190,Space Sci-Fi
+0435761,Computer Animation
+0435761,Supernatural Fantasy
+0435761,Urban Adventure
+0435761,Adventure
+0435761,Animation
+0435761,Comedy
+0435761,Family
+0435761,Fantasy
+2106476,Danish
+2106476,Psychological Drama
+2106476,Tragedy
+2106476,Drama
+0044741,Japanese
+0044741,Psychological Drama
+0044741,Tragedy
+0044741,Drama
+0338013,Dark Romance
+0338013,Psychological Drama
+0338013,Drama
+0338013,Romance
+0338013,Sci-Fi
+1255953,French
+1255953,Suspense Mystery
+1255953,Drama
+1255953,Mystery
+1255953,War
+0053604,Dark Comedy
+0053604,Farce
+0053604,Feel-Good Romance
+0053604,Holiday Comedy
+0053604,Holiday Romance
+0053604,Quirky Comedy
+0053604,Romantic Comedy
+0053604,Satire
+0053604,Workplace Drama
+0053604,Comedy
+0056172,Adventure Epic
+0056172,Desert Adventure
+0056172,Epic
+0056172,Tragedy
+0056172,War Epic
+0056172,Adventure
+0056172,Biography
+0056172,Drama
+0056172,War
+0062622,Adventure Epic
+0062622,Artificial Intelligence
+0062622,Epic
+0062622,Psychological Drama
+0062622,Sci-Fi Epic
+0062622,Space Sci-Fi
+0062622,Adventure
+0062622,Sci-Fi
+0105236,Gangster
+0105236,Heist
+0105236,Psychological Thriller
+0105236,Crime
+0105236,Thriller
+0086250,Drug Crime
+0086250,Epic
+0086250,Gangster
+0086250,One-Person Army Action
+0086250,Tragedy
+0086250,Crime
+0086250,Drama
+0113277,Action Epic
+0113277,Cop Drama
+0113277,Epic
+0113277,Gangster
+0113277,Heist
+0113277,Psychological Drama
+0113277,True Crime
+0113277,Action
+0113277,Crime
+0113277,Drama
+0036775,Film Noir
+0036775,Hard-boiled Detective
+0036775,Crime
+0036775,Drama
+0036775,Mystery
+0036775,Thriller
+1049413,Buddy Comedy
+1049413,Coming-of-Age
+1049413,Computer Animation
+1049413,Globetrotting Adventure
+1049413,Quest
+1049413,Adventure
+1049413,Animation
+1049413,Comedy
+1049413,Drama
+1049413,Family
+0053125,Spy
+0053125,Adventure
+0053125,Drama
+0053125,Mystery
+0053125,Thriller
+0986264,Hindi
+0986264,Coming-of-Age
+0986264,Drama
+0986264,Family
+0093058,Dark Comedy
+0093058,Period Drama
+0093058,Psychological Drama
+0093058,Drama
+0093058,War
+0022100,German
+0022100,Psychological Thriller
+0022100,Serial Killer
+0022100,Suspense Mystery
+0022100,Crime
+0022100,Mystery
+0022100,Thriller
+0033467,Epic
+0033467,Period Drama
+0033467,Psychological Drama
+0033467,Tragedy
+0033467,Drama
+0033467,Mystery
+0211915,French
+0211915,Feel-Good Romance
+0211915,Quirky Comedy
+0211915,Romantic Comedy
+0211915,Comedy
+0211915,Romance
+0052357,Conspiracy Thriller
+0052357,Dark Romance
+0052357,Psychological Thriller
+0052357,Suspense Mystery
+0052357,Tragedy
+0052357,Tragic Romance
+0052357,Mystery
+0052357,Romance
+0052357,Thriller
+1832382,Persian
+1832382,Legal Drama
+1832382,Psychological Drama
+1832382,Drama
+0095016,Dark Comedy
+0095016,Disaster
+0095016,One-Person Army Action
+0095016,Action
+0095016,Holiday
+0095016,Thriller
+0056592,Legal Drama
+0056592,Period Drama
+0056592,Crime
+0056592,Drama
+0070735,Caper
+0070735,Comedy
+0070735,Crime
+0070735,Drama
+0097576,Action Epic
+0097576,Adventure Epic
+0097576,Desert Adventure
+0097576,Globetrotting Adventure
+0097576,Quest
+0097576,Supernatural Fantasy
+0097576,Action
+0097576,Adventure
+0097576,Fantasy
+0066921,Dark Comedy
+0066921,Dystopian Sci-Fi
+0066921,Crime
+0066921,Sci-Fi
+0017136,German
+0017136,Artificial Intelligence
+0017136,Dystopian Sci-Fi
+0017136,Epic
+0017136,Sci-Fi Epic
+0017136,Steampunk
+0017136,Drama
+0017136,Sci-Fi
+0208092,Caper
+0208092,Dark Comedy
+0208092,Gangster
+0208092,Comedy
+0208092,Crime
+8579674,Epic
+8579674,Period Drama
+8579674,War Epic
+8579674,Action
+8579674,Drama
+8579674,War
+0119488,Conspiracy Thriller
+0119488,Cop Drama
+0119488,Hard-boiled Detective
+0119488,Period Drama
+0119488,Police Procedural
+0119488,Suspense Mystery
+0119488,Whodunnit
+0119488,Crime
+0119488,Drama
+0119488,Mystery
+0363163,German
+0363163,Docudrama
+0363163,Period Drama
+0363163,Political Drama
+0363163,Tragedy
+0363163,Biography
+0363163,Drama
+0363163,History
+0363163,War
+5074352,Hindi
+5074352,Coming-of-Age
+5074352,Martial Arts
+5074352,Action
+5074352,Biography
+5074352,Drama
+5074352,Sport
+0040522,Italian
+0040522,Financial Drama
+0040522,Psychological Drama
+0040522,Quest
+0040522,Tragedy
+0040522,Drama
+15398776,Docudrama
+15398776,Epic
+15398776,Historical Epic
+15398776,Period Drama
+15398776,Psychological Drama
+15398776,Biography
+15398776,Drama
+15398776,History
+0993846,Dark Comedy
+0993846,Docudrama
+0993846,Epic
+0993846,Financial Drama
+0993846,Raunchy Comedy
+0993846,Satire
+0993846,True Crime
+0993846,Workplace Drama
+0993846,Biography
+0993846,Comedy
+0120382,Dark Comedy
+0120382,High-Concept Comedy
+0120382,Psychological Drama
+0120382,Satire
+0120382,Showbiz Drama
+0120382,Comedy
+0120382,Drama
+6966692,Docudrama
+6966692,Period Drama
+6966692,Road Trip
+6966692,Biography
+6966692,Comedy
+6966692,Drama
+6966692,Holiday
+6966692,Music
+0372784,Action Epic
+0372784,Epic
+0372784,Psychological Drama
+0372784,Superhero
+0372784,Tragedy
+0372784,Action
+0372784,Crime
+0372784,Drama
+0372784,Thriller
+1130884,Psychological Thriller
+1130884,Suspense Mystery
+1130884,Drama
+1130884,Mystery
+1130884,Thriller
+8503618,Epic
+8503618,Historical Epic
+8503618,Biography
+8503618,Drama
+8503618,History
+8503618,Musical
+0055031,Legal Drama
+0055031,Drama
+0055031,History
+0055031,War
+0075314,Psychological Drama
+0075314,Crime
+0075314,Drama
+0059578,One-Person Army Action
+0059578,Period Drama
+0059578,Quest
+0059578,Spaghetti Western
+0059578,Drama
+0059578,Western
+0053291,Buddy Comedy
+0053291,Farce
+0053291,Romantic Comedy
+0053291,Satire
+0053291,Screwball Comedy
+0053291,Comedy
+0053291,Music
+0053291,Romance
+0107290,Dinosaur Adventure
+0107290,Jungle Adventure
+0107290,Action
+0107290,Adventure
+0107290,Sci-Fi
+0107290,Thriller
+0469494,Epic
+0469494,Period Drama
+0469494,Psychological Drama
+0469494,Tragedy
+0469494,Drama
+0012349,Buddy Comedy
+0012349,Farce
+0012349,Slapstick
+0012349,Comedy
+0012349,Drama
+0012349,Family
+10272386,Psychological Drama
+10272386,Drama
+10272386,Mystery
+0042192,Showbiz Drama
+0042192,Drama
+0167404,Psychological Drama
+0167404,Psychological Thriller
+0167404,Suspense Mystery
+0167404,Drama
+0167404,Mystery
+0167404,Thriller
+0089881,Japanese
+0089881,Epic
+0089881,Period Drama
+0089881,Samurai
+0089881,Tragedy
+0089881,War Epic
+0089881,Action
+0089881,Drama
+0089881,War
+0112641,Docudrama
+0112641,Epic
+0112641,Gangster
+0112641,Period Drama
+0112641,True Crime
+0112641,Crime
+0112641,Drama
+0477348,Contemporary Western
+0477348,Psychological Thriller
+0477348,Serial Killer
+0477348,Crime
+0477348,Drama
+0477348,Thriller
+0084787,Alien Invasion
+0084787,Body Horror
+0084787,Monster Horror
+0084787,Psychological Horror
+0084787,Splatter Horror
+0084787,Supernatural Horror
+0084787,Suspense Mystery
+0084787,Tragedy
+0084787,Horror
+0084787,Mystery
+1745960,Action Epic
+1745960,Epic
+1745960,Action
+1745960,Drama
+1392214,Psychological Thriller
+1392214,Suspense Mystery
+1392214,Crime
+1392214,Drama
+1392214,Mystery
+1392214,Thriller
+0457430,Spanish
+0457430,Coming-of-Age
+0457430,Dark Fantasy
+0457430,Fairy Tale
+0457430,Period Drama
+0457430,Supernatural Fantasy
+0457430,Teen Fantasy
+0457430,Tragedy
+0457430,Drama
+0457430,Fantasy
+0105695,Period Drama
+0105695,Tragedy
+0105695,Western Epic
+0105695,Drama
+0105695,Western
+0266697,Kung Fu
+0266697,Martial Arts
+0266697,One-Person Army Action
+0266697,Action
+0266697,Crime
+0266697,Thriller
+0252488,Turkish
+0252488,Satire
+0252488,Comedy
+0268978,Docudrama
+0268978,Period Drama
+0268978,Psychological Drama
+0268978,Biography
+0268978,Drama
+0268978,Mystery
+0040897,Tragedy
+0040897,Adventure
+0040897,Drama
+0040897,Western
+0347149,Japanese
+0347149,Adventure Epic
+0347149,Anime
+0347149,Epic
+0347149,Hand-Drawn Animation
+0347149,Supernatural Fantasy
+0347149,Adventure
+0347149,Animation
+0347149,Family
+0347149,Fantasy
+0266543,Animal Adventure
+0266543,Buddy Comedy
+0266543,Computer Animation
+0266543,Quest
+0266543,Sea Adventure
+0266543,Adventure
+0266543,Animation
+0266543,Comedy
+0266543,Family
+0055630,Japanese
+0055630,One-Person Army Action
+0055630,Period Drama
+0055630,Samurai
+0055630,Action
+0055630,Drama
+0055630,Thriller
+0057115,Epic
+0057115,Period Drama
+0057115,Prison Drama
+0057115,War Epic
+0057115,Adventure
+0057115,Drama
+0057115,Thriller
+0057115,War
+4729430,Hand-Drawn Animation
+4729430,Holiday Animation
+4729430,Holiday Comedy
+4729430,Holiday Family
+4729430,Adventure
+4729430,Animation
+4729430,Comedy
+4729430,Family
+4729430,Fantasy
+4729430,Holiday
+0080678,Docudrama
+0080678,Period Drama
+0080678,Tragedy
+0080678,Biography
+0080678,Drama
+0071853,Farce
+0071853,Parody
+0071853,Quest
+0071853,Satire
+0071853,Sketch Comedy
+0071853,Slapstick
+0071853,Sword & Sorcery
+0071853,Adventure
+0071853,Comedy
+0071853,Fantasy
+0346336,Italian
+0346336,Epic
+0346336,Drama
+0346336,Romance
+0046912,Crime
+0046912,Drama
+0046912,Mystery
+0046912,Thriller
+0031381,Costume Drama
+0031381,Epic
+0031381,Period Drama
+0031381,Psychological Drama
+0031381,Romantic Epic
+0031381,Tragic Romance
+0031381,War Epic
+0031381,Drama
+0031381,Romance
+0031381,War
+1305806,Spanish
+1305806,Dark Romance
+1305806,Erotic Thriller
+1305806,Legal Thriller
+1305806,Period Drama
+1305806,Psychological Drama
+1305806,Psychological Thriller
+1305806,Suspense Mystery
+1305806,Tragedy
+1305806,Whodunnit
+32820897,Japanese
+32820897,Adult Animation
+32820897,Anime
+32820897,Dark Fantasy
+32820897,Hand-Drawn Animation
+32820897,Shōnen
+32820897,Supernatural Fantasy
+32820897,Sword & Sorcery
+32820897,Action
+32820897,Adventure
+0071315,Conspiracy Thriller
+0071315,Hard-boiled Detective
+0071315,Period Drama
+0071315,Psychological Drama
+0071315,Psychological Thriller
+0071315,Tragedy
+0071315,Drama
+0071315,Mystery
+0071315,Thriller
+0120735,Dark Comedy
+0120735,Farce
+0120735,Gangster
+0120735,Heist
+0120735,Comedy
+0120735,Crime
+0434409,Action Epic
+0434409,Dystopian Sci-Fi
+0434409,Epic
+0434409,Political Drama
+0434409,Political Thriller
+0434409,Sci-Fi Epic
+0434409,Superhero
+0434409,Action
+0434409,Drama
+0434409,Sci-Fi
+2096673,Coming-of-Age
+2096673,Computer Animation
+2096673,Farce
+2096673,High-Concept Comedy
+2096673,Psychological Drama
+2096673,Adventure
+2096673,Animation
+2096673,Comedy
+2096673,Drama
+2096673,Family
+0042876,Japanese
+0042876,Period Drama
+0042876,Crime
+0042876,Drama
+0042876,Mystery
+0264464,Caper
+0264464,Coming-of-Age
+0264464,Docudrama
+0264464,Globetrotting Adventure
+0264464,Period Drama
+0264464,True Crime
+0264464,Biography
+0264464,Crime
+0264464,Drama
+5027774,Dark Comedy
+5027774,Satire
+5027774,Comedy
+5027774,Crime
+5027774,Drama
+0117951,Dark Comedy
+0117951,Drug Crime
+0117951,Psychological Drama
+0117951,Crime
+0117951,Drama
+0050212,Jungle Adventure
+0050212,War Epic
+0050212,Adventure
+0050212,Drama
+0050212,War
+1201607,Action Epic
+1201607,Dark Fantasy
+1201607,Fantasy Epic
+1201607,Sword & Sorcery
+1201607,Teen Adventure
+1201607,Teen Fantasy
+1201607,Tragedy
+1201607,Adventure
+1201607,Family
+1201607,Fantasy
+0097165,Coming-of-Age
+0097165,Teen Drama
+0097165,Comedy
+0097165,Drama
+0116282,Cop Drama
+0116282,Dark Comedy
+0116282,Police Procedural
+0116282,Tragedy
+0116282,Crime
+0116282,Drama
+0116282,Thriller
+0081398,Boxing
+0081398,Docudrama
+0081398,Period Drama
+0081398,Psychological Drama
+0081398,Biography
+0081398,Drama
+0081398,Sport
+1291584,Boxing
+1291584,Action
+1291584,Drama
+1291584,Sport
+29623480,Animal Adventure
+29623480,Artificial Intelligence
+29623480,Computer Animation
+29623480,Survival
+29623480,Adventure
+29623480,Animation
+29623480,Family
+29623480,Sci-Fi
+0072684,Adventure Epic
+0072684,Costume Drama
+0072684,Dark Comedy
+0072684,Epic
+0072684,Globetrotting Adventure
+0072684,Period Drama
+0072684,Political Drama
+0072684,Psychological Drama
+0072684,Tragedy
+0072684,Adventure
+0052618,Adventure Epic
+0052618,Costume Drama
+0052618,Epic
+0052618,Period Drama
+0052618,Sword & Sandal
+0052618,Adventure
+0052618,Drama
+0405159,Boxing
+0405159,Psychological Drama
+0405159,Tragedy
+0405159,Drama
+0405159,Sport
+1392190,Action Epic
+1392190,Adventure Epic
+1392190,Car Action
+1392190,Desert Adventure
+1392190,Dystopian Sci-Fi
+1392190,Epic
+1392190,Quest
+1392190,Road Trip
+1392190,Action
+1392190,Adventure
+1205489,Dark Comedy
+1205489,Psychological Drama
+1205489,Drama
+0096283,Japanese
+0096283,Anime
+0096283,Fairy Tale
+0096283,Hand-Drawn Animation
+0096283,Iyashikei
+0096283,Adventure
+0096283,Animation
+0096283,Comedy
+0096283,Family
+0096283,Fantasy
+0118849,Persian
+0118849,Drama
+0118849,Family
+0118849,Sport
+2119532,Docudrama
+2119532,Epic
+2119532,Period Drama
+2119532,War Epic
+2119532,Biography
+2119532,Drama
+2119532,History
+2119532,War
+2278388,Period Drama
+2278388,Quirky Comedy
+2278388,Comedy
+2278388,Drama
+2024544,Costume Drama
+2024544,Docudrama
+2024544,Epic
+2024544,Period Drama
+2024544,Psychological Drama
+2024544,Tragedy
+2024544,Biography
+2024544,Drama
+2024544,History
+0112471,Tragic Romance
+0112471,Comedy
+0112471,Drama
+0112471,Romance
+0083658,Artificial Intelligence
+0083658,Cyber Thriller
+0083658,Cyberpunk
+0083658,Dystopian Sci-Fi
+0083658,Psychological Drama
+0083658,Psychological Thriller
+0083658,Action
+0083658,Drama
+0083658,Sci-Fi
+0083658,Thriller
+0382932,Animal Adventure
+0382932,Buddy Comedy
+0382932,Computer Animation
+0382932,Quirky Comedy
+0382932,Satire
+0382932,Adventure
+0382932,Animation
+0382932,Comedy
+0382932,Family
+0382932,Fantasy
+0353969,Korean
+0353969,Dark Comedy
+0353969,Police Procedural
+0353969,Serial Killer
+0353969,True Crime
+0353969,Crime
+0353969,Drama
+0353969,Mystery
+0353969,Thriller
+10872600,Superhero
+10872600,Supernatural Fantasy
+10872600,Urban Adventure
+10872600,Action
+10872600,Adventure
+10872600,Fantasy
+10872600,Sci-Fi
+0892769,Action Epic
+0892769,Adventure Epic
+0892769,Coming-of-Age
+0892769,Computer Animation
+0892769,Epic
+0892769,Fantasy Epic
+0892769,Sword & Sorcery
+0892769,Teen Adventure
+0892769,Teen Fantasy
+0892769,Action
+2267998,Erotic Thriller
+2267998,Psychological Drama
+2267998,Psychological Thriller
+2267998,Suspense Mystery
+2267998,Tragedy
+2267998,Whodunnit
+2267998,Drama
+2267998,Mystery
+2267998,Thriller
+0198781,Buddy Comedy
+0198781,Computer Animation
+0198781,Dark Comedy
+0198781,Farce
+0198781,Satire
+0198781,Slapstick
+0198781,Supernatural Fantasy
+0198781,Urban Adventure
+0198781,Adventure
+0198781,Animation
+0073195,Disaster
+0073195,Monster Horror
+0073195,Sea Adventure
+0073195,Survival
+0073195,Adventure
+0073195,Horror
+0073195,Thriller
+0107207,Docudrama
+0107207,Legal Drama
+0107207,Period Drama
+0107207,Political Drama
+0107207,Prison Drama
+0107207,Tragedy
+0107207,True Crime
+0107207,Biography
+0107207,Crime
+0107207,Drama
+1950186,Car Action
+1950186,Docudrama
+1950186,Motorsport
+1950186,Period Drama
+1950186,Action
+1950186,Biography
+1950186,Drama
+1950186,Sport
+3011894,Spanish
+3011894,Dark Comedy
+3011894,Psychological Drama
+3011894,Psychological Thriller
+3011894,Satire
+3011894,Comedy
+3011894,Drama
+3011894,Thriller
+0015864,Farce
+0015864,Feel-Good Romance
+0015864,Romantic Comedy
+0015864,Satire
+0015864,Slapstick
+0015864,Adventure
+0015864,Comedy
+0015864,Drama
+0015864,Romance
+0015864,Western
+0015324,Bumbling Detective
+0015324,Farce
+0015324,Feel-Good Romance
+0015324,Romantic Comedy
+0015324,Slapstick
+0015324,Action
+0015324,Comedy
+0015324,Romance
+0978762,Adult Animation
+0978762,Coming-of-Age
+0978762,Dark Comedy
+0978762,Period Drama
+0978762,Psychological Drama
+0978762,Stop Motion Animation
+0978762,Animation
+0978762,Comedy
+0978762,Drama
+0077416,Epic
+0077416,War Epic
+0077416,Drama
+0077416,War
+0046268,French
+0046268,Psychological Drama
+0046268,Survival
+0046268,Adventure
+0046268,Drama
+0046268,Thriller
+0017925,Farce
+0017925,Slapstick
+0017925,Action
+0017925,Adventure
+0017925,Comedy
+0017925,Drama
+0017925,War
+3315342,Contemporary Western
+3315342,Dystopian Sci-Fi
+3315342,Quest
+3315342,Road Trip
+3315342,Superhero
+3315342,Tragedy
+3315342,Action
+3315342,Drama
+3315342,Sci-Fi
+3315342,Thriller
+0031679,Political Drama
+0031679,Comedy
+0031679,Drama
+0075148,Boxing
+0075148,Drama
+0075148,Sport
+0047296,Legal Drama
+0047296,Legal Thriller
+0047296,Tragedy
+0047296,Crime
+0047296,Drama
+0047296,Thriller
+0046438,Japanese
+0046438,Psychological Drama
+0046438,Drama
+0050986,Swedish
+0050986,Psychological Drama
+0050986,Drama
+0050986,Romance
+0325980,Sea Adventure
+0325980,Supernatural Fantasy
+0325980,Swashbuckler
+0325980,Action
+0325980,Adventure
+0325980,Fantasy
+1895587,Docudrama
+1895587,Legal Drama
+1895587,Period Drama
+1895587,True Crime
+1895587,Workplace Drama
+1895587,Biography
+1895587,Crime
+1895587,Drama
+0041959,Film Noir
+0041959,Hard-boiled Detective
+0041959,Spy
+0041959,Whodunnit
+0041959,Drama
+0041959,Mystery
+0041959,Thriller
+26548265,Tamil
+26548265,One-Person Army Action
+26548265,Action
+26548265,Crime
+26548265,Drama
+26548265,Thriller
+0113247,French
+0113247,Gangster
+0113247,Psychological Drama
+0113247,Crime
+0113247,Drama
+15097216,Tamil
+15097216,Legal Drama
+15097216,Crime
+15097216,Drama
+0088247,Artificial Intelligence
+0088247,Cyberpunk
+0088247,Dystopian Sci-Fi
+0088247,Time Travel
+0088247,Urban Adventure
+0088247,Action
+0088247,Adventure
+0088247,Sci-Fi
+0118715,Buddy Comedy
+0118715,Drug Crime
+0118715,Satire
+0118715,Stoner Comedy
+0118715,Comedy
+0118715,Crime
+0059742,Classic Musical
+0059742,Epic
+0059742,Period Drama
+0059742,Biography
+0059742,Drama
+0059742,Family
+0059742,Musical
+0059742,Romance
+5323662,Japanese
+5323662,Adult Animation
+5323662,Anime
+5323662,Coming-of-Age
+5323662,Hand-Drawn Animation
+5323662,Psychological Drama
+5323662,Shōnen
+5323662,Slice of Life
+5323662,Animation
+5323662,Drama
+30472557,Japanese
+30472557,Adult Animation
+30472557,Anime
+30472557,Dark Romance
+30472557,Hand-Drawn Animation
+30472557,Shōnen
+30472557,Supernatural Fantasy
+30472557,Teen Fantasy
+30472557,Teen Romance
+30472557,Urban Adventure
+0036868,Epic
+0036868,Feel-Good Romance
+0036868,Drama
+0036868,Romance
+0036868,War
+0050976,Swedish
+0050976,Dark Comedy
+0050976,Period Drama
+0050976,Psychological Drama
+0050976,Drama
+0050976,Fantasy
+3170832,Psychological Drama
+3170832,Drama
+3170832,Thriller
+0395169,Docudrama
+0395169,Epic
+0395169,Biography
+0395169,Drama
+0395169,History
+0395169,War
+0381681,Feel-Good Romance
+0381681,Drama
+0381681,Romance
+0091763,Docudrama
+0091763,Jungle Adventure
+0091763,Period Drama
+0091763,Tragedy
+0091763,Drama
+0091763,War
+0317705,Computer Animation
+0317705,Superhero
+0317705,Urban Adventure
+0317705,Action
+0317705,Adventure
+0317705,Animation
+0317705,Family
+0070047,Body Horror
+0070047,Psychological Drama
+0070047,Psychological Horror
+0070047,Supernatural Horror
+0070047,Tragedy
+0070047,Horror
+1028532,Animal Adventure
+1028532,Biography
+1028532,Drama
+1028532,Family
+1979320,Docudrama
+1979320,Motorsport
+1979320,Period Drama
+1979320,Biography
+1979320,Drama
+1979320,Sport
+0032138,Adventure Epic
+0032138,Classic Musical
+0032138,Fairy Tale
+0032138,Fantasy Epic
+0032138,Quest
+0032138,Adventure
+0032138,Family
+0032138,Fantasy
+0032138,Musical
+0092005,Coming-of-Age
+0092005,Dark Comedy
+0092005,Quest
+0092005,Adventure
+0092005,Comedy
+0092005,Drama
+0129167,Alien Invasion
+0129167,Artificial Intelligence
+0129167,Buddy Comedy
+0129167,Hand-Drawn Animation
+0129167,High-Concept Comedy
+0129167,Kaiju
+0129167,Space Sci-Fi
+0129167,Action
+0129167,Adventure
+0129167,Animation
+0019254,Costume Drama
+0019254,Legal Drama
+0019254,Period Drama
+0019254,Psychological Drama
+0019254,Tragedy
+0019254,Biography
+0019254,Drama
+0019254,History
+0476735,Turkish
+0476735,Coming-of-Age
+0476735,Political Drama
+0476735,Drama
+0476735,Family
+0058946,Arabic
+0058946,Docudrama
+0058946,Political Drama
+0058946,Drama
+0058946,War
+4016934,Korean
+4016934,Dark Romance
+4016934,Erotic Thriller
+4016934,Psychological Thriller
+4016934,Steamy Romance
+4016934,Drama
+4016934,Romance
+4016934,Thriller
+0074958,Dark Comedy
+0074958,Workplace Drama
+0074958,Drama
+1954470,Hindi
+1954470,Gangster
+1954470,Satire
+1954470,True Crime
+1954470,Action
+1954470,Comedy
+1954470,Crime
+1954470,Drama
+1954470,Thriller
+4430212,Hindi
+4430212,Suspense Mystery
+4430212,Crime
+4430212,Drama
+4430212,Mystery
+4430212,Thriller
+11032374,Japanese
+11032374,Adult Animation
+11032374,Anime
+11032374,Dark Fantasy
+11032374,Hand-Drawn Animation
+11032374,Shōnen
+11032374,Superhero
+11032374,Supernatural Fantasy
+11032374,Sword & Sorcery
+11032374,Action
+0032551,Period Drama
+0032551,Tragedy
+0032551,Drama
+0035446,Screwball Comedy
+0035446,Comedy
+0035446,Romance
+0035446,War
+10189514,Tamil
+10189514,Drama
